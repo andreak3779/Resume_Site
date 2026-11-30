@@ -359,25 +359,10 @@ a:focus-visible {
 }
 
 .course-group + .course-group {
-    margin-top: 1.25rem;
+    margin-top: 0.75rem;
 }
 
-.course-group-title {
-    margin-bottom: 0.75rem;
-    font-size: 1.05rem;
-    font-weight: 700;
-    color: var(--color-surface-dark);
-}
-
-.course-group-header {
-    margin-bottom: 0.75rem;
-}
-
-.course-group-button {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
+.course-group-summary {
     padding: 0.95rem 1.1rem;
     border: 1px solid rgba(74, 78, 105, 0.15);
     border-radius: 1rem;
@@ -386,39 +371,20 @@ a:focus-visible {
     font-weight: 700;
     color: var(--color-surface-dark);
     cursor: pointer;
-    transition: all 0.3s ease;
 }
 
-.course-group-button:hover,
-.course-group-button:focus-visible {
+.course-group-summary:hover,
+.course-group-summary:focus-visible {
     background: linear-gradient(90deg, rgba(201, 173, 167, 0.2), rgba(255, 250, 248, 0.5));
     border-color: var(--color-accent);
 }
 
-.course-group-title-text {
-    flex: 1;
-    text-align: left;
-}
-
-.collapse-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 1.5rem;
-    height: 1.5rem;
-    margin-left: 0.5rem;
-    font-size: 0.8rem;
-    transition: transform 0.3s ease;
-}
-
-.collapse-icon::before {
-    content: '▼';
-    font-size: 0.75rem;
+.course-group-summary::marker {
     color: var(--color-accent);
 }
 
-.course-group-button[aria-expanded="false"] .collapse-icon {
-    transform: rotate(-90deg);
+.course-group[open] > .course-group-summary {
+    margin-bottom: 0.75rem;
 }
 
 .course-list {

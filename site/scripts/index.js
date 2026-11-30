@@ -1,3 +1,7 @@
+const COURSE_DATA_URL = 'data/courses.json';
+const COURSE_SCHEMA_VERSION = 1;
+const COURSE_LINK_PREFIX = 'https://app.pluralsight.com/';
+
 document.addEventListener('DOMContentLoaded', () => {
 	const printButton = document.getElementById('printResume');
 	if (printButton) {
@@ -7,156 +11,106 @@ document.addEventListener('DOMContentLoaded', () => {
 	}
 
 	const coursesContainer = document.getElementById('pluralsight-courses');
-	if (coursesContainer) {
-		loadCompletedCourses(coursesContainer);
+	const coursesStatus = document.getElementById('pluralsight-status');
+	if (coursesContainer && coursesStatus) {
+		loadCompletedCourses(coursesContainer, coursesStatus);
 	}
 });
 
-async function loadCompletedCourses(container) {
-	container.innerHTML = '<p class="text-muted mb-0">Loading completed courses...</p>';
+// data/courses.json is generated (see README). Only the status line is announced to screen
+// readers; the list itself is not a live region.
+async function loadCompletedCourses(container, status) {
+	status.textContent = 'Loading completed courses...';
 
 	try {
-		const response = await fetch('data/completed_courses_with_type.json');
+		const response = await fetch(COURSE_DATA_URL);
 		if (!response.ok) {
 			throw new Error(`Request failed with status ${response.status}`);
 		}
 
-		const courses = await response.json();
-		const validCourses = Array.isArray(courses)
-			? courses.filter((course) => course && course.pluralsight_course_name)
-			: [];
-
-		if (validCourses.length === 0) {
-			container.innerHTML = '<p class="text-muted mb-0">No completed courses available.</p>';
+		const data = await response.json();
+		if (data.schema_version !== COURSE_SCHEMA_VERSION) {
+			showCourseProblem(status, 'The course list is in a format this page does not understand.');
+			console.error(`Unknown course list version: ${data.schema_version}`);
 			return;
 		}
 
-		// Group by skill, then by type within each skill
-		const groupedBySkill = validCourses.reduce((skills, course) => {
-			const skill = course.pluralsight_course_skill || 'Communications';
-			const type = course.pluralsight_course_type || 'Course';
-			
-			if (!skills[skill]) {
-				skills[skill] = {};
-			}
-			if (!skills[skill][type]) {
-				skills[skill][type] = [];
-			}
-			
-			skills[skill][type].push({
-				name: course.pluralsight_course_name,
-				type: type,
-				skill: skill
-			});
-			
-			return skills;
-		}, {});
+		const items = data.topics.flatMap((topic) => topic.items);
+		if (items.length === 0) {
+			status.textContent = 'No completed courses available.';
+			return;
+		}
 
-		// Sort courses within each type
-		Object.values(groupedBySkill).forEach((typeGroups) => {
-			Object.values(typeGroups).forEach((courses) => {
-				courses.sort((left, right) => left.name.localeCompare(right.name));
-			});
-		});
+		const groups = createElement('div', 'course-groups');
+		groups.append(...data.topics.map(createTopicGroup));
+		container.replaceChildren(createTopicSummary(items.length, data.topics), groups);
 
-		const fragment = document.createDocumentFragment();
-		fragment.appendChild(createSkillSummary(validCourses.length, groupedBySkill));
-
-		// Sort skills alphabetically
-		Object.keys(groupedBySkill)
-			.sort((left, right) => left.localeCompare(right))
-			.forEach((skillName) => {
-				fragment.appendChild(createSkillGroup(skillName, groupedBySkill[skillName]));
-			});
-
-		container.replaceChildren(fragment);
+		const labs = items.filter((item) => item.kind === 'lab').length;
+		status.textContent = `${items.length} completed: ${items.length - labs} courses and ${labs} labs in ${data.topics.length} topics.`;
 	} catch (error) {
 		console.error('Unable to load completed courses.', error);
-		container.innerHTML = '<p class="text-danger mb-0">Unable to load completed courses right now.</p>';
+		showCourseProblem(status, 'Unable to load completed courses right now.');
 	}
 }
 
-function createSkillSummary(totalCount, groupedBySkill) {
-	const wrapper = document.createElement('div');
-	wrapper.className = 'course-summary';
+function showCourseProblem(status, message) {
+	status.classList.replace('text-muted', 'text-danger');
+	status.textContent = message;
+}
 
-	const total = document.createElement('div');
-	total.className = 'summary-pill';
-	total.innerHTML = `<span class="summary-label">Total</span><strong>${totalCount}</strong>`;
-	wrapper.appendChild(total);
+// Text is always set with textContent, never as HTML.
+function createElement(tag, className, text) {
+	const element = document.createElement(tag);
+	element.className = className;
+	if (text !== undefined) {
+		element.textContent = text;
+	}
+	return element;
+}
 
-	Object.keys(groupedBySkill)
-		.sort((left, right) => left.localeCompare(right))
-		.forEach((skillName) => {
-			const skillCourses = [];
-			Object.values(groupedBySkill[skillName]).forEach((courses) => {
-				skillCourses.push(...courses);
-			});
-			
-			const pill = document.createElement('div');
-			pill.className = 'summary-pill';
-			pill.innerHTML = `<span class="summary-label">${skillName}</span><strong>${skillCourses.length}</strong>`;
-			wrapper.appendChild(pill);
-		});
-
+function createTopicSummary(total, topics) {
+	const wrapper = createElement('div', 'course-summary');
+	wrapper.appendChild(createSummaryPill('Total', total));
+	topics.forEach((topic) => {
+		wrapper.appendChild(createSummaryPill(topic.name, topic.items.length));
+	});
 	return wrapper;
 }
 
-function createSkillGroup(skillName, typeGroups) {
-	const section = document.createElement('section');
-	section.className = 'course-group';
+function createSummaryPill(label, count) {
+	const pill = createElement('div', 'summary-pill');
+	pill.append(createElement('span', 'summary-label', label), createElement('strong', '', count));
+	return pill;
+}
 
-	// Count total courses in this skill
-	let totalInSkill = 0;
-	Object.values(typeGroups).forEach((courses) => {
-		totalInSkill += courses.length;
-	});
+function createTopicGroup(topic) {
+	const group = createElement('details', 'course-group');
+	group.id = `topic-${topic.id}`;
 
-	// Create unique ID for this skill group
-	const skillId = `collapse-${skillName.replace(/\s+/g, '-').toLowerCase()}`;
+	const summary = createElement('summary', 'course-group-summary', `${topic.name} (${topic.items.length})`);
+	const list = createElement('ul', 'list-group course-list');
+	list.append(...topic.items.map(createCourseItem));
 
-	// Create collapsible button/heading
-	const button = document.createElement('button');
-	button.className = 'course-group-button';
-	button.setAttribute('type', 'button');
-	button.setAttribute('data-bs-toggle', 'collapse');
-	button.setAttribute('data-bs-target', `#${skillId}`);
-	button.setAttribute('aria-expanded', 'true');
-	button.setAttribute('aria-controls', skillId);
-	button.innerHTML = `<span class="course-group-title-text">${skillName} (${totalInSkill})</span><span class="collapse-icon" aria-hidden="true"></span>`;
+	group.append(summary, list);
+	return group;
+}
 
-	const heading = document.createElement('div');
-	heading.className = 'course-group-header';
-	heading.appendChild(button);
+function createCourseItem(course) {
+	const item = createElement('li', 'list-group-item');
 
-	const list = document.createElement('ul');
-	list.id = skillId;
-	list.className = 'list-group course-list collapse show';
-	list.setAttribute('data-bs-parent', '');
+	let title;
+	if (course.url.startsWith(COURSE_LINK_PREFIX)) {
+		title = createElement('a', 'course-name', course.title);
+		title.href = course.url;
+		title.target = '_blank';
+		title.rel = 'noopener';
+	} else {
+		title = createElement('span', 'course-name', course.title);
+	}
 
-	// Process each type within this skill
-	Object.keys(typeGroups)
-		.sort((left, right) => left.localeCompare(right))
-		.forEach((typeName) => {
-			typeGroups[typeName].forEach((course) => {
-				const item = document.createElement('li');
-				item.className = 'list-group-item';
-				
-				const courseName = document.createElement('span');
-				courseName.className = 'course-name';
-				courseName.textContent = course.name;
-				
-				const typeBadge = document.createElement('span');
-				typeBadge.className = 'badge ms-2';
-				typeBadge.classList.add(course.type === 'Lab' ? 'bg-info' : 'bg-secondary');
-				typeBadge.textContent = course.type;
-				
-				item.appendChild(courseName);
-				item.appendChild(typeBadge);
-				list.appendChild(item);
-			});
-		});
+	const isLab = course.kind === 'lab';
+	const badge = createElement('span', `badge ms-2 ${isLab ? 'text-bg-info' : 'text-bg-secondary'}`, isLab ? 'Lab' : 'Course');
 
-	section.append(heading, list);
-	return section;
+	item.append(title, badge);
+	return item;
 }

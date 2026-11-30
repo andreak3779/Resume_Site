@@ -22,8 +22,7 @@
   .hero-panel,
   .content-card,
   .skill-group,
-  .summary-pill,
-  .course-list .list-group-item {
+  .summary-pill {
     background: #fff !important;
     color: #000 !important;
     box-shadow: none !important;
@@ -74,24 +73,17 @@
     margin-top: 1.5rem;
   }
 
-  .course-group,
-  .course-group-button {
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
-  }
-
-  .course-group-button {
-    border: 1px solid #ccc !important;
-    background: #fff !important;
-    color: #000 !important;
-  }
-
-  .collapse-icon {
+  /* Print the count for each topic, not the course lists. */
+  .course-groups {
     display: none !important;
   }
 
-  .course-list {
-    display: block !important;
+  .summary-pill {
+    break-inside: avoid;
+  }
+
+  .summary-label {
+    color: #333 !important;
   }
 
   .site-footer {
