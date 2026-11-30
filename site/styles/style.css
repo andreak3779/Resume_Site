@@ -468,3 +468,14 @@ a:focus-visible {
         text-align: center;
     }
 }
+
+/* Set by index.js when the tabs cannot work. */
+.tabs-unavailable .resume-nav {
+    display: none;
+}
+
+.tabs-unavailable .tab-content > .tab-pane {
+    display: block;
+    opacity: 1;
+    margin-bottom: 1.5rem;
+}

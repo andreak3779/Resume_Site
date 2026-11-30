@@ -3,6 +3,11 @@ const COURSE_SCHEMA_VERSION = 1;
 const COURSE_LINK_PREFIX = 'https://app.pluralsight.com/';
 
 document.addEventListener('DOMContentLoaded', () => {
+	// Without Bootstrap the tabs cannot switch, so show every section instead.
+	if (!window.bootstrap) {
+		document.documentElement.classList.add('tabs-unavailable');
+	}
+
 	const printButton = document.getElementById('printResume');
 	if (printButton) {
 		printButton.addEventListener('click', () => {

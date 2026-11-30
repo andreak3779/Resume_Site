@@ -31,12 +31,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v6.0.2
-      # Stops the deploy on bad course data or on contact details anywhere under site/.
+      # Stops the deploy on bad data, on contact details anywhere under site/, or on a page that
+      # does not match site/data/resume.json.
       - name: Check the site before publishing
         run: |
           python3 -m venv "$RUNNER_TEMP/check"
           "$RUNNER_TEMP/check/bin/pip" install --quiet --disable-pip-version-check -r scripts/requirements-check.txt
           "$RUNNER_TEMP/check/bin/python" scripts/check_site.py
+          python3 scripts/render_resume.py --check
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v6.0.0
       - name: Upload GitHub Pages artifact

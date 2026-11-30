@@ -7,8 +7,9 @@ A clean, responsive static resume website for Andrea Kaplen built with HTML5, Bo
 A lightweight, static resume site built with semantic HTML5, Bootstrap v5 components, and vanilla JavaScript. The site dynamically renders completed Pluralsight courses from JSON data, includes responsive design, professional styling, and a print stylesheet for PDF export. Key features:
 - Responsive navigation and layout with Bootstrap v5
 - Completed courses grouped by topic, from [data/courses.json](site/data/courses.json)
-- Resume content maintained in [site/index.html](site/index.html)
+- Resume content written into [site/index.html](site/index.html) from [data/resume.json](site/data/resume.json)
 - Print-friendly styles for exporting as PDF
+- Readable without JavaScript, apart from the course list
 - Deployment to GitHub Pages with a manually run GitHub Actions workflow
 
 ## Project structure
@@ -16,15 +17,19 @@ A lightweight, static resume site built with semantic HTML5, Bootstrap v5 compon
 ```
 ├── README.md                           — this file
 ├── schemas/
-│   └── courses.schema.json             — shape of the course data (generated)
+│   ├── courses.schema.json             — shape of the course data (generated)
+│   └── resume.schema.json              — shape of the resume data (generated)
 ├── scripts/
+│   ├── render_resume.py                — writes the resume data into index.html
 │   ├── check_site.py                   — checks run before every deploy
 │   └── requirements-check.txt          — pinned packages for that check
 ├── site/                               — deployed site folder
 │   ├── .nojekyll                       — disable Jekyll processing for GitHub Pages
 │   ├── index.html                      — main resume page
+│   ├── favicon.svg                     — browser tab icon
 │   ├── data/
-│   │   └── courses.json                — completed courses by topic (generated)
+│   │   ├── courses.json                — completed courses by topic (generated)
+│   │   └── resume.json                 — resume content (generated)
 │   ├── scripts/
 │   │   └── index.js                    — DOM helpers and course rendering
 │   └── styles/
@@ -47,8 +52,9 @@ gh workflow run deploy.yml --ref master
 
 The workflow:
 1. Checks out the code
-2. Checks the site, and stops if the course data does not match its schema, a topic id is used twice,
-   or a file under `site/` looks like it holds an email address or phone number
+2. Checks the site, and stops if a data file does not match its schema, a topic id is used twice, a
+   file under `site/` looks like it holds an email address or phone number, or `index.html` does not
+   match `resume.json`
 3. Configures GitHub Pages
 4. Uploads only the `site/` folder as a GitHub Pages artifact
 5. Deploys the artifact to GitHub Pages
@@ -58,6 +64,7 @@ To run the same check locally:
 ```sh
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-check.txt
 .venv/bin/python scripts/check_site.py
+python3 scripts/render_resume.py --check
 ```
 
 **Live site**: <https://andreak3779.github.io/Resume_Site/>
@@ -87,16 +94,24 @@ python3 -m http.server 8000
 
 ## Content sources
 
-- Resume details: [site/index.html](site/index.html)
-- Course data: [site/data/courses.json](site/data/courses.json) and
-  [schemas/courses.schema.json](schemas/courses.schema.json). Both are written by
-  `jobo export-resume-site` from
-  [job-o-matic-assistant](https://github.com/andreak3779/job-o-matic-assistant); do not edit them by
-  hand:
+The resume and the course list come from
+[job-o-matic-assistant](https://github.com/andreak3779/job-o-matic-assistant). Do not edit these by
+hand:
 
-  ```sh
-  jobo export-resume-site --apply --site-dir path/to/Resume_Site
-  ```
+- [site/data/resume.json](site/data/resume.json) and [site/data/courses.json](site/data/courses.json),
+  with their schemas in [schemas/](schemas)
+- the blocks of `site/index.html` between `<!-- resume:NAME -->` and `<!-- /resume:NAME -->`
+
+To update the site, from a checkout of this repository:
+
+```sh
+jobo export-resume-site --apply --site-dir .
+python3 scripts/render_resume.py
+git diff
+```
+
+Read the diff, commit, push and run the deploy workflow. The rest of `index.html` (the tabs, the
+training introduction and the page frame) is edited by hand.
 
 ## Accessibility & UX
 
@@ -104,7 +119,8 @@ python3 -m http.server 8000
 - Keyboard navigation support
 - Skip-link functionality
 - Responsive design for all screen sizes
-- Print-friendly layout for PDF export (course counts by topic, without the course lists)
+- Compact print layout for PDF export: it leaves out the summary paragraph, the summary cards and
+  the course lists, and prints the course count for each topic
 - Good color contrast and readable font sizing
 
 ## Public repositories
