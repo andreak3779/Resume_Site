@@ -24,7 +24,7 @@ A lightweight, static resume site built with semantic HTML5, Bootstrap v5 compon
 │   ├── check_site.py                   — checks run before every deploy
 │   └── requirements-check.txt          — pinned packages for that check
 ├── site/                               — deployed site folder
-│   ├── .nojekyll                       — disable Jekyll processing for GitHub Pages
+│   ├── .nojekyll                       — only needed if Pages ever publishes from a branch
 │   ├── index.html                      — main resume page
 │   ├── favicon.svg                     — browser tab icon
 │   ├── data/
@@ -39,7 +39,7 @@ A lightweight, static resume site built with semantic HTML5, Bootstrap v5 compon
 │   ├── copilot-instructions.md         — Copilot build guidelines
 │   └── workflows/
 │       └── deploy.yml                  — GitHub Pages deployment workflow
-└── .vscode/                            — VS Code workspace settings
+└── .gitignore
 ```
 
 ## Deployment

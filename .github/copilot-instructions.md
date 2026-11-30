@@ -49,4 +49,5 @@ Create and maintain a resume website using the following technologies only:
 - `scripts/index.js` handles dynamic course rendering.
 - `styles/style.css` and `styles/print.css` support both screen and print/PDF output.
 - No broken layout, duplicate blocks, or console errors.
+- `python3 scripts/render_resume.py --check` and `scripts/check_site.py` pass (see the README).
 - The final site must work when deployed as a static GitHub Pages site.
