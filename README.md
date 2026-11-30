@@ -6,7 +6,7 @@ A clean, responsive static resume website for Andrea Kaplen built with HTML5, Bo
 
 A lightweight, static resume site built with semantic HTML5, Bootstrap v5 components, and vanilla JavaScript. The site dynamically renders completed Pluralsight courses from JSON data, includes responsive design, professional styling, and a print stylesheet for PDF export. Key features:
 - Responsive navigation and layout with Bootstrap v5
-- Dynamic course rendering from [data/completed_courses_with_type.json](site/data/completed_courses_with_type.json)
+- Completed courses grouped by topic, from [data/courses.json](site/data/courses.json)
 - Resume content maintained in [site/index.html](site/index.html)
 - Print-friendly styles for exporting as PDF
 - Deployment to GitHub Pages with a manually run GitHub Actions workflow
@@ -15,11 +15,16 @@ A lightweight, static resume site built with semantic HTML5, Bootstrap v5 compon
 
 ```
 ├── README.md                           — this file
+├── schemas/
+│   └── courses.schema.json             — shape of the course data (generated)
+├── scripts/
+│   ├── check_site.py                   — checks run before every deploy
+│   └── requirements-check.txt          — pinned packages for that check
 ├── site/                               — deployed site folder
 │   ├── .nojekyll                       — disable Jekyll processing for GitHub Pages
 │   ├── index.html                      — main resume page
 │   ├── data/
-│   │   └── completed_courses_with_type.json  — course data by type
+│   │   └── courses.json                — completed courses by topic (generated)
 │   ├── scripts/
 │   │   └── index.js                    — DOM helpers and course rendering
 │   └── styles/
@@ -42,9 +47,18 @@ gh workflow run deploy.yml --ref master
 
 The workflow:
 1. Checks out the code
-2. Configures GitHub Pages
-3. Uploads only the `site/` folder as a GitHub Pages artifact
-4. Deploys the artifact to GitHub Pages
+2. Checks the site, and stops if the course data does not match its schema, a topic id is used twice,
+   or a file under `site/` looks like it holds an email address or phone number
+3. Configures GitHub Pages
+4. Uploads only the `site/` folder as a GitHub Pages artifact
+5. Deploys the artifact to GitHub Pages
+
+To run the same check locally:
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-check.txt
+.venv/bin/python scripts/check_site.py
+```
 
 **Live site**: <https://andreak3779.github.io/Resume_Site/>
 
@@ -54,13 +68,13 @@ The workflow:
 - Visit the live GitHub Pages site: <https://andreak3779.github.io/Resume_Site/>
 
 ### Locally
-1. Open [site/index.html](site/index.html) in a browser, or
-2. Run a local static server from the project root:
+Run a local static server from the project root. Opening the file directly does not load the course
+list.
 
-   ```sh
-   python3 -m http.server 8000
-   # then open http://localhost:8000/site/
-   ```
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000/site/
+```
 
 ## Technologies
 
@@ -74,7 +88,15 @@ The workflow:
 ## Content sources
 
 - Resume details: [site/index.html](site/index.html)
-- Course data: [site/data/completed_courses_with_type.json](site/data/completed_courses_with_type.json) (grouped by type: Course, Lab)
+- Course data: [site/data/courses.json](site/data/courses.json) and
+  [schemas/courses.schema.json](schemas/courses.schema.json). Both are written by
+  `jobo export-resume-site` from
+  [job-o-matic-assistant](https://github.com/andreak3779/job-o-matic-assistant); do not edit them by
+  hand:
+
+  ```sh
+  jobo export-resume-site --apply --site-dir path/to/Resume_Site
+  ```
 
 ## Accessibility & UX
 
@@ -82,7 +104,7 @@ The workflow:
 - Keyboard navigation support
 - Skip-link functionality
 - Responsive design for all screen sizes
-- Print-friendly layout for PDF export
+- Print-friendly layout for PDF export (course counts by topic, without the course lists)
 - Good color contrast and readable font sizing
 
 ## Public repositories

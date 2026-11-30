@@ -1,0 +1,1733 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "angular",
+      "name": "Angular",
+      "items": [
+        {
+          "title": "Angular Deep Dive: Advanced State Management",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-deep-dive-advanced-state-management"
+        },
+        {
+          "title": "Angular Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/fundamentals-angular"
+        },
+        {
+          "title": "Angular HTTP Playbook",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-http-playbook"
+        },
+        {
+          "title": "Angular in Practice: Authentication and Authorization",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-practice-authentication-authorization"
+        },
+        {
+          "title": "Angular Monorepos with Nx",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-deep-dive-monorepos-nx"
+        },
+        {
+          "title": "Angular Routing and Navigation Playbook",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-routing-navigation-playbook"
+        },
+        {
+          "title": "Angular Signals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-signals"
+        },
+        {
+          "title": "Angular Unit Testing",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular--unit-testing"
+        },
+        {
+          "title": "Angular: CLI Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-cli-playbook"
+        },
+        {
+          "title": "Angular: RxJS for Reactive Programming",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-rxjs-reactive-programming"
+        },
+        {
+          "title": "Angular: Services and Dependency Injection",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/services-angular"
+        },
+        {
+          "title": "Angular: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/big-picture-angular"
+        },
+        {
+          "title": "Apply Clean Code Practices in Angular",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/68840d50-6fa0-4b8d-935f-0c3ac9d7512e/learn"
+        },
+        {
+          "title": "Authentication and Authorization in Angular",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/authentication-authorization-angular"
+        },
+        {
+          "title": "Build Lazy-loaded Features with Signals in Angular",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/cc6438d9-ae48-4828-a35b-c5771be0985c/learn"
+        },
+        {
+          "title": "Build Your First Angular Application",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/89f78dfe-6c5f-4cf5-98fb-cd2739fc726f/learn"
+        },
+        {
+          "title": "End-to-end Angular Testing with Cypress",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-end-to-end-testing-cypress"
+        },
+        {
+          "title": "Manage State with NgRx in Angular",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/d56e7829-5ace-4992-8c30-c7b95db6c04d/learn"
+        },
+        {
+          "title": "Manage State with Signal Store in Angular",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/add3494d-f40e-4281-aa9e-1d36bc94948d/learn"
+        },
+        {
+          "title": "Modern Angular Patterns and Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-foundations-modern-patterns-best-practices"
+        },
+        {
+          "title": "Modern State Management with Angular Signals and NgRx SignalStore",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-deep-dive-modern-state-signals-signal-store"
+        },
+        {
+          "title": "NgRx Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/ngrx-fundamentals"
+        },
+        {
+          "title": "NgRx State Management in Angular",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-deep-dive-ngrx-fundamentals"
+        },
+        {
+          "title": "RxJS and Angular Signals Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rxjs-angular-signals-fundamentals"
+        },
+        {
+          "title": "Scalable Architecture in Angular",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-deep-dive-scalable-architecture"
+        },
+        {
+          "title": "Secure Coding in Angular",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/angular-practice-secure-coding"
+        },
+        {
+          "title": "What Is Angular?",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/what-is-angular"
+        }
+      ]
+    },
+    {
+      "id": "apis-rest-microservices",
+      "name": "APIs, REST & Microservices",
+      "items": [
+        {
+          "title": "API Security Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/api-security-practices"
+        },
+        {
+          "title": "API Testing Strategies",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/api-testing-strategies"
+        },
+        {
+          "title": "Building a REST API with Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-building-rest-api"
+        },
+        {
+          "title": "Designing APIs for Microservices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/designing-apis-microservices"
+        },
+        {
+          "title": "Designing RESTful Web APIs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/restful-web-apis-designing"
+        },
+        {
+          "title": "Documenting APIs Effectively",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/documenting-apis-effectively"
+        },
+        {
+          "title": "GraphQL Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/graphql-foundations"
+        },
+        {
+          "title": "GraphQL: Design and Implement Schemas",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/graphql-design-implement-schemas"
+        },
+        {
+          "title": "GraphQL: Features and Tools for Dynamic Applications",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/graphql-features-tools-dynamic-applications"
+        },
+        {
+          "title": "GraphQL: Resolvers and Data Fetching",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/graphql-resolvers-data-fetching"
+        },
+        {
+          "title": "GraphQL: Securing and Optimizing APIs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/graphql-securing-optimizing-apis"
+        },
+        {
+          "title": "gRPC Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/grpc-fundamentals"
+        },
+        {
+          "title": "Guided: Building a REST API in Python",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/guided-building-a-rest-api-in-python"
+        },
+        {
+          "title": "Guided: Exploring Best Practices in RESTful API Development",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/cbeb1fbc-a6aa-400f-b43a-153d0eb4f738/learn"
+        },
+        {
+          "title": "Guided: Exploring gRPC Foundations",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/8df5cd81-692d-4307-97b3-33c9b7f77e67/learn"
+        },
+        {
+          "title": "Implementing Rest APIs in Node.js",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/implementing-rest-apis-nodejs"
+        },
+        {
+          "title": "Microservice Architecture in ASP.NET Core",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microservice-architecture-aspnet-core"
+        },
+        {
+          "title": "Microservices Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microservices-foundations"
+        },
+        {
+          "title": "Microservices: Architectural Strategies and Techniques",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microservices-architectural-strategies-techniques"
+        },
+        {
+          "title": "Microservices: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microservices-big-picture"
+        },
+        {
+          "title": "Protocol Buffer Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/protocol-buffer-fundamentals"
+        },
+        {
+          "title": "REST Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/fundamentals-rest"
+        }
+      ]
+    },
+    {
+      "id": "asp-net-core-net",
+      "name": "ASP.NET Core & .NET",
+      "items": [
+        {
+          "title": ".NET Desktop Development",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/dot-net-6-desktop-development-big-picture"
+        },
+        {
+          "title": "ASP.NET Core 10 Blazor Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/blazor-foundations"
+        },
+        {
+          "title": "ASP.NET Core 10: Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-10-big-picture"
+        },
+        {
+          "title": "ASP.NET Core Clean Architecture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-clean-architecture"
+        },
+        {
+          "title": "ASP.NET Core Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-fundamentals"
+        },
+        {
+          "title": "ASP.NET Core MVC Deep Dive",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-mvc-deep-dive"
+        },
+        {
+          "title": "ASP.NET Core SignalR Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-signalr-fundamentals"
+        },
+        {
+          "title": "ASP.NET Core: Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-big-picture"
+        },
+        {
+          "title": "Asynchronous Programming in C#",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-10-asynchronous-programming"
+        },
+        {
+          "title": "Building a Data-driven ASP.NET Core Application with EF Core",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-ef-core-building-data-driven-application"
+        },
+        {
+          "title": "C# 14 Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-14-best-practices"
+        },
+        {
+          "title": "C# 14 Collections and LINQ",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-14-collections-linq"
+        },
+        {
+          "title": "C# 14: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-14-big-picture"
+        },
+        {
+          "title": "C# Design Patterns",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-10-design-patterns"
+        },
+        {
+          "title": "Dapper: Getting Started",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/getting-started-dapper"
+        },
+        {
+          "title": "Debugging and Error Handling in ASP.NET Core",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-debugging-error-handling"
+        },
+        {
+          "title": "EF Core 10: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/ef-core-10-big-picture"
+        },
+        {
+          "title": "EF Core Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/ef-core-8-fundamentals"
+        },
+        {
+          "title": "Logging, Monitoring, and OpenTelemetry in ASP.NET Core 10",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/logging-monitoring-opentelemetry-asp-dot-net-core-10"
+        },
+        {
+          "title": "Modeling and Relationships with EF Core 10",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/modeling-relationships-ef-core-10"
+        },
+        {
+          "title": "NoSQL and Polyglot Data Access in C# 14",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-14-nosql-polyglot-data-access"
+        },
+        {
+          "title": "Secure Coding with C#",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-10-owasp-secure-coding"
+        },
+        {
+          "title": "SOLID Principles for C# Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/csharp-solid-principles"
+        },
+        {
+          "title": "Using ASP.NET Core Web API and NoSQL Databases",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/asp-dot-net-core-6-webapi-using-nosql-databases"
+        },
+        {
+          "title": "What's New in .NET 10",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/whats-new-dot-net-10"
+        },
+        {
+          "title": "What's New in ASP.NET 10",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/whats-new-asp-dot-net-10"
+        },
+        {
+          "title": "What’s New in C# 14",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/whats-new-c-sharp-14"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "items": [
+        {
+          "title": "Advanced Claude Code",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/advanced-claude-code"
+        },
+        {
+          "title": "Advanced Prompt Engineering for Claude",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-advanced-prompt-engineering"
+        },
+        {
+          "title": "Anthropic API Introduction",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/anthropic-api-introduction"
+        },
+        {
+          "title": "Automating Workflows with Claude Code",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/automating-workflows-claude-code"
+        },
+        {
+          "title": "Building Applications with Claude",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/building-applications-claude"
+        },
+        {
+          "title": "Building Custom Claude Skills",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/building-custom-claude-skills"
+        },
+        {
+          "title": "Building with Claude Agent SDK",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/building-claude-agent-sdk"
+        },
+        {
+          "title": "Claude Advanced Features",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-advanced-features"
+        },
+        {
+          "title": "Claude API Fundamentals",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/d09b0464-21ed-45ae-b6c7-58b35b859758/learn"
+        },
+        {
+          "title": "Claude Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-best-practices"
+        },
+        {
+          "title": "Claude Code in Practice",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-code-practice"
+        },
+        {
+          "title": "Claude Code Testing and Debugging",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-code-testing-debugging"
+        },
+        {
+          "title": "Claude Practical Applications",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-practical-applications"
+        },
+        {
+          "title": "Claude Practical Applications",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/practical-applications-claude"
+        },
+        {
+          "title": "Foundations of Claude",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-foundations"
+        },
+        {
+          "title": "Introduction to Claude",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-claude"
+        },
+        {
+          "title": "Introduction to Claude Code",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-code-introduction"
+        },
+        {
+          "title": "Prompting Basics for Claude",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/claude-prompting-basics"
+        }
+      ]
+    },
+    {
+      "id": "generative-ai-ai-assisted-development",
+      "name": "Generative AI & AI-Assisted Development",
+      "items": [
+        {
+          "title": "Advanced AI-assisted Development",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/advanced-ai-assisted-development"
+        },
+        {
+          "title": "Advanced Prompt Engineering",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/advanced-prompt-engineering"
+        },
+        {
+          "title": "Agentic AI for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/agentic-ai-developers"
+        },
+        {
+          "title": "Applied AI-Assisted Coding",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/applied-ai-assisted-coding"
+        },
+        {
+          "title": "ChatGPT Prompt Engineering and Evaluation",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/fdb2115a-88fd-440e-bb19-ff1aafb673a4/learn"
+        },
+        {
+          "title": "CI/CD Integration with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/ci-cd-integration-github-copilot"
+        },
+        {
+          "title": "Code Review with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/code-review-with-github-copilot"
+        },
+        {
+          "title": "Core Concepts of Generative AI for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/developers-core-concepts-generative-ai"
+        },
+        {
+          "title": "Creating Developer Documentation with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/creating-developer-documentation-github-copilot"
+        },
+        {
+          "title": "Debug and Troubleshoot Code with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/debug-troubleshoot-code-github-copilot"
+        },
+        {
+          "title": "Domain-specific LLM Agents",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/domain-specific-llm-agents"
+        },
+        {
+          "title": "Evaluating and Optimizing LLM Agents",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/evaluating-optimizing-llm-agents"
+        },
+        {
+          "title": "Frameworks for Developing LLM Agents",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/frameworks-developing-llm-agents"
+        },
+        {
+          "title": "Generative AI Data Privacy and Safe Use for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/safe-use-developers-generative-ai-data-privacy"
+        },
+        {
+          "title": "Generative AI for Interviewees",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/generative-ai-interviewees-1"
+        },
+        {
+          "title": "Generative AI Foundations - Agentic AI",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/generative-ai-foundations-agentic-ai"
+        },
+        {
+          "title": "Generative AI Foundations - Ethics, Issues, and Limitations of Generative AI",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/generative-ai-foundations-ethics-issues-limitations"
+        },
+        {
+          "title": "Generative AI Foundations - Getting Started",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/getting-started-generative-ai-foundations"
+        },
+        {
+          "title": "Generative AI Foundations - Prompt Engineering",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/prompt-engineering-generative-ai-foundations"
+        },
+        {
+          "title": "Generative AI Foundations: Generative AI in Action",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/generative-ai-foundations-in-action"
+        },
+        {
+          "title": "Generative AI Models and Architecture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/generative-ai-models-architecture"
+        },
+        {
+          "title": "Getting Started on Prompt Engineering with Generative AI",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/prompt-engineering-generative-ai-getting-started"
+        },
+        {
+          "title": "GitHub Copilot Administration and Deployment",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-copilot-administration-deployment"
+        },
+        {
+          "title": "GitHub Copilot Code Review",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-copilot-code-review"
+        },
+        {
+          "title": "Github Copilot Enterprise",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-copilot-enterprise"
+        },
+        {
+          "title": "GitHub Copilot Fundamentals: AI Agents",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-copilot-fundamentals-ai-agents"
+        },
+        {
+          "title": "GitHub Copilot in the CLI",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-copilot-cli"
+        },
+        {
+          "title": "Introduction to AI-assisted Coding",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-ai-assisted-coding"
+        },
+        {
+          "title": "Introduction to Context Engineering",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/context-engineering-introduction"
+        },
+        {
+          "title": "Introduction to Developing AI Agents",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-developing-ai-agents"
+        },
+        {
+          "title": "Introduction to Open-source LLMs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/open-source-llms-introduction"
+        },
+        {
+          "title": "Models and Parameters for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/developers-models-parameters"
+        },
+        {
+          "title": "Navigating and Analyzing Codebases with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/navigating-analyzing-codebases-github-copilot"
+        },
+        {
+          "title": "Production-ready AI-assisted Development and Workflows",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/production-ready-ai-assisted-development-workflows"
+        },
+        {
+          "title": "Prompt Engineering Best Practices",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/ff25fd91-fdf8-4bbb-a978-fcb02af77cc4/learn"
+        },
+        {
+          "title": "Prompt Engineering Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/best-practices-prompt-engineering"
+        },
+        {
+          "title": "Prompt Engineering for Improved Performance",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/improved-performance-prompt-engineering"
+        },
+        {
+          "title": "Refactor and Optimize Code with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/refactor-optimize-code-github-copilot"
+        },
+        {
+          "title": "Refactoring Legacy Code with AI",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/refactoring-legacy-code-ai"
+        },
+        {
+          "title": "Secure Development with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/secure-development-github-copilot"
+        },
+        {
+          "title": "Vector Databases & Embeddings for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/vector-databases-embeddings-developers"
+        },
+        {
+          "title": "Vector Databases and Embeddings for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/developers-vector-databases-embeddings"
+        },
+        {
+          "title": "Writing Tests with GitHub Copilot",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/writing-tests-github-copilot"
+        }
+      ]
+    },
+    {
+      "id": "github-actions-docker-kubernetes",
+      "name": "GitHub Actions, Docker & Kubernetes",
+      "items": [
+        {
+          "title": "Authoring and Maintaining GitHub Actions Workflows",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-actions-authoring-maintaining-workflows"
+        },
+        {
+          "title": "Consuming GitHub Actions Workflows",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/consuming-github-actions-workflows"
+        },
+        {
+          "title": "Docker and Kubernetes: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/docker-kubernetes-big-picture"
+        },
+        {
+          "title": "Docker for Software Development: Docker Compose",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/docker-developers-docker-compose"
+        },
+        {
+          "title": "Docker for Software Development: Docker Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/docker-developers-docker-foundations"
+        },
+        {
+          "title": "Docker for Software Development: Your First Docker App",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/docker-developers-first-docker-app"
+        },
+        {
+          "title": "Docker Hands-on Sandbox",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/3367a18b-d8ab-44f9-80d2-65a327a2c583"
+        },
+        {
+          "title": "Getting Started with Docker",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/docker-getting-started-2023"
+        },
+        {
+          "title": "Getting Started with NGINX",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nginx-getting-started"
+        },
+        {
+          "title": "GitHub Actions: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/github-actions-big-picture"
+        },
+        {
+          "title": "Guided: Deploy and Manage Your First App on Kubernetes",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/f6354a5d-bf65-4ac2-9945-b339ac6cec72"
+        },
+        {
+          "title": "Implement and Manage NGINX",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/6fceeb12-3795-49e7-990e-0b96d27f829d"
+        },
+        {
+          "title": "Kubernetes Basic Concepts and Configuration",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-basic-concepts-configuration"
+        },
+        {
+          "title": "Kubernetes for Software Development: Deploying Your Code",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-software-development-deploying-code"
+        },
+        {
+          "title": "Kubernetes for Software Development: Integrating Volumes and Using Multi-container Pods",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-software-development-integrating-volumes-using-multi-container-pods"
+        },
+        {
+          "title": "Kubernetes for Software Development: Kubernetes Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-software-development-kubernetes-foundations"
+        },
+        {
+          "title": "Kubernetes for Software Development: Moving from Docker Compose to Kubernetes",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-software-development-moving-docker-compose-kubernetes"
+        },
+        {
+          "title": "Kubernetes for Software Development: Moving to the Cloud",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kubernetes-software-development-moving-cloud"
+        },
+        {
+          "title": "Lab - Docker and Kubernetes: The Big Picture",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/14dd5101-b0cd-41c3-bd9a-3105c39323e6"
+        }
+      ]
+    },
+    {
+      "id": "kusto-query-language-kql",
+      "name": "Kusto Query Language (KQL)",
+      "items": [
+        {
+          "title": "Filter and Search Data with Kusto Query Language (KQL)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kql-filter-search-data-kusto-query-language"
+        },
+        {
+          "title": "Summarize and Aggregate Data with Kusto Query Language (KQL)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kql-summarize-aggregate-data-kusto-query-language"
+        },
+        {
+          "title": "Up and Running with Kusto Query Language (KQL)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/kql-up-running-kusto-query-language"
+        }
+      ]
+    },
+    {
+      "id": "leadership-soft-skills",
+      "name": "Leadership & Soft Skills",
+      "items": [
+        {
+          "title": "Becoming a Better Communicator",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/becoming-better-communicator"
+        },
+        {
+          "title": "Becoming a Better Listener",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/becoming-a-better-listener"
+        },
+        {
+          "title": "Becoming a Better Negotiator",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/becoming-better-negotiator"
+        },
+        {
+          "title": "Better Communication for Better Relationships",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/better-communication-for-better-relationships"
+        },
+        {
+          "title": "Building Healthy Interpersonal Relationships at Work",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/building-healthy-interpersonal-relationships-at-work"
+        },
+        {
+          "title": "Dealing with Stress and Anxiety in the Workplace",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/workplace-stress-anxiety"
+        },
+        {
+          "title": "Effective Communication: How Hedging Is Harming Your Credibility",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/effective-communication-how-hedging-is-harming-your-credibility"
+        },
+        {
+          "title": "How to Be a Great Mentee: Get More Out of Mentoring",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/how-to-be-a-great-mentee-get-more-out-of-mentoring"
+        },
+        {
+          "title": "How to Be a Great Mentor: Get More out of Mentoring",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/how-to-be-great-mentor"
+        },
+        {
+          "title": "How to Recognize, Prevent, and Manage Burnout",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/recognize-prevent-manage-burn-out"
+        },
+        {
+          "title": "Improving Interpersonal Skills",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/improving-interpersonal-skills"
+        },
+        {
+          "title": "Introduction to Emotional Intelligence",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-to-emotional-intelligence"
+        },
+        {
+          "title": "Introduction to Leadership and Management for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-to-leadership-and-management-for-developers"
+        },
+        {
+          "title": "Leadership and Communication Skills for Software Engineers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/leadership-and-communication-skills-for-software-engineers"
+        },
+        {
+          "title": "Leadership for Non-managers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/leadership-for-non-managers"
+        },
+        {
+          "title": "Managing IT: Communication",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/managing-it-communication"
+        },
+        {
+          "title": "Overcoming Imposter Syndrome",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/overcoming-imposter-syndrome"
+        },
+        {
+          "title": "Understanding Your Audience",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/understanding-your-audience"
+        },
+        {
+          "title": "Working and Communicating with Different Personalities",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/working-and-communicating-with-different-personalities"
+        }
+      ]
+    },
+    {
+      "id": "messaging-event-driven",
+      "name": "Messaging & Event-Driven",
+      "items": [
+        {
+          "title": "Introduction to Event-Driven Architecture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/introduction-to-event-driven-architecture"
+        },
+        {
+          "title": "Microsoft Azure Service Bus In-depth",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-service-bus-in-depth"
+        },
+        {
+          "title": "RabbitMQ by Example",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rabbitmq-by-example"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "items": [
+        {
+          "title": "A Working Introduction to Azure Cosmos DB for NoSQL",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/982a1f7f-d4fe-4841-af23-a8de45d09170"
+        },
+        {
+          "title": "Accessing and Using the Azure Cloud Shell",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/accessing-and-using-the-azure-cloud-shell"
+        },
+        {
+          "title": "Accessing and Using the Azure Portal",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/accessing-and-using-the-azure-portal"
+        },
+        {
+          "title": "Architectural Considerations for Azure Monitoring, Automation, and Cost Management",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-solutions-architecture-monitoring-automation-cost-management"
+        },
+        {
+          "title": "Archive Cosmos DB Data Using the Change Feed and an Azure Function",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/e462c65c-e26b-4317-a84c-d0e2f104ce8c"
+        },
+        {
+          "title": "Azure AI Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-ai-fundamentals"
+        },
+        {
+          "title": "Azure Compute Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-compute"
+        },
+        {
+          "title": "Azure Container Instances - Deploying and Running a Container",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/e9346eb8-1036-4688-ab6d-3d21612f0707"
+        },
+        {
+          "title": "Azure Cosmos DB Deep Dive",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/azure-cosmos-db-deep-dive"
+        },
+        {
+          "title": "Azure Database Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-database"
+        },
+        {
+          "title": "Azure Developer Associate (AZ-204): Certification Essentials",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/az-204-certification-essentials"
+        },
+        {
+          "title": "Azure Developer Associate (AZ-204): Implementing App and Container Solutions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/az-204-app-container-solutions-implementing"
+        },
+        {
+          "title": "Azure Functions Deep Dive",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/azure-functions-deep-dive"
+        },
+        {
+          "title": "Azure Governance and Compliance Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-governance-and-compliance"
+        },
+        {
+          "title": "Azure Identity and Access Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-identity-access"
+        },
+        {
+          "title": "Azure Identity and Access Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-identity-and-access-fundamentals"
+        },
+        {
+          "title": "Azure Monitoring Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-monitoring"
+        },
+        {
+          "title": "Azure Networking Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-networking"
+        },
+        {
+          "title": "Azure Organization and Portal Basics",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/azure-organization-and-portal-basics"
+        },
+        {
+          "title": "Azure Security Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-security"
+        },
+        {
+          "title": "Azure Solutions Architecture Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-solutions-architecture-foundations"
+        },
+        {
+          "title": "Azure Storage Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-fundamentals-storage"
+        },
+        {
+          "title": "Basic Cost Optimization in Azure",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-basic-cost-optimization"
+        },
+        {
+          "title": "Basic Navigation and Deployment Patterns for Azure",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/basic-navigation-and-deployment-patterns-for-azure"
+        },
+        {
+          "title": "Copying Files Using Azure Container Instance",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/2d195dcf-dce7-4596-b0bb-5b73a1498ab3"
+        },
+        {
+          "title": "Cost Planning and Management in Azure",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/cost-planning-and-management-in-azure"
+        },
+        {
+          "title": "Create a Group and Add a Member in Microsoft Entra ID",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/create-a-group-and-add-a-member-in-microsoft-entra-id"
+        },
+        {
+          "title": "Creating a Web App with Azure App Service",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/b1b2b6b4-66be-4086-b6f2-0e6d88e8f918"
+        },
+        {
+          "title": "Creating an Azure Storage Account and Blob Container",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/creating-an-azure-storage-account-and-blob-container"
+        },
+        {
+          "title": "Creating an Azure Storage Account and File Share",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/e937e799-0878-4052-8d22-0c4e9a23a697"
+        },
+        {
+          "title": "Creating Your First Azure Linux Virtual Machine",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/1b087347-5fc6-4422-88fb-e9c3cf4eebe8"
+        },
+        {
+          "title": "Demo: Diagnose and Fix Common IAM Access Issues",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-iam-demo-diagnose-fix-common-access-issues"
+        },
+        {
+          "title": "Deploy and Run an Azure Function",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/2dc586a9-5e96-4c27-b696-b374d6b12c90"
+        },
+        {
+          "title": "Deploy Azure Container Instances",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-container-instances-deploy"
+        },
+        {
+          "title": "Deploying a Simple Azure SQL Database",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/ff4f541a-2d41-45a0-b4f8-9b3033665476"
+        },
+        {
+          "title": "Deploying a Virtual Machine Using the Azure Portal",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/0c811b36-f5c1-4997-9114-135b763ad719"
+        },
+        {
+          "title": "Deploying a Virtual Network and Subnet",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/d1edfe88-acb7-41e2-9870-a4b565330bdc"
+        },
+        {
+          "title": "Deploying Azure Functions as REST APIs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-functions-deploying-rest-apis"
+        },
+        {
+          "title": "Deploying Your First Azure Virtual Machine",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/deploying-your-first-azure-virtual-machine"
+        },
+        {
+          "title": "Designing Serverless Architectures with Azure Functions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-functions-designing-serverless-architecture"
+        },
+        {
+          "title": "Exploring the Azure Portal and Core Services",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/exploring-the-azure-portal-and-core-services"
+        },
+        {
+          "title": "How to Design Resilient and Sustainable Architectures on Azure",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-solutions-architecture-resilient-sustainable-design"
+        },
+        {
+          "title": "How to Scale and Optimize Solutions with Azure",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-solutions-architecture-scale-optimize"
+        },
+        {
+          "title": "Ignition: Azure IAM",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-iam-ignition2"
+        },
+        {
+          "title": "Insert and Query JSON Documents in Cosmos DB",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/702def3f-c748-4120-95be-e80c705ddfde"
+        },
+        {
+          "title": "Integrate Azure Container Instances with Azure Services",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-container-instances-integrate-azure-services"
+        },
+        {
+          "title": "Integrating Azure Functions with CI/CD Pipelines",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-functions-integrating-cicd-pipelines"
+        },
+        {
+          "title": "Introduction to Serverless with Azure Functions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/introduction-to-serverless-with-azure-functions"
+        },
+        {
+          "title": "Manage Azure Container Instances",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-container-instances-manage"
+        },
+        {
+          "title": "Manage Events with Azure Event Grid and Azure CLI",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/d1b9242d-5bf9-4260-ad6f-9b90b2be62ff"
+        },
+        {
+          "title": "Microsoft Azure Cosmos DB Developer (DP-420): Design and Implement Data Distribution",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microsoft-azure-cosmos-developer-dp-420-design-implement-data-distribution-cert"
+        },
+        {
+          "title": "Microsoft Azure Cosmos DB Developer (DP-420): Design and Implement Data Models",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microsoft-azure-cosmos-developer-dp-420-design-implement-data-models-cert"
+        },
+        {
+          "title": "Microsoft Azure Cosmos DB Developer (DP-420): Integrate an Azure Cosmos DB Solution",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microsoft-azure-cosmos-developer-dp-420-integrate-solution-cert"
+        },
+        {
+          "title": "Microsoft Azure Fundamentals (AZ-900): Azure Architecture and Services",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-azure-fundamentals-(az-900)-azure-architecture-and-services"
+        },
+        {
+          "title": "Microsoft Azure Fundamentals (AZ-900): Azure Security Management and Governance",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-azure-fundamentals-(az-900)-azure-security-management-and-governance"
+        },
+        {
+          "title": "Microsoft Azure Fundamentals (AZ-900): Exam Preparation",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/microsoft-azure-fundamentals-az-900-exam-preparation"
+        },
+        {
+          "title": "Microsoft Azure Fundamentals (AZ-900): Foundational Cloud Concepts",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-azure-fundamentals-(az-900)-foundational-cloud-concepts"
+        },
+        {
+          "title": "Microsoft Azure Fundamentals (AZ-900): Identity, Deployment, and Management",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-azure-fundamentals-(az-900)-identity-deployment-and-management"
+        },
+        {
+          "title": "Microsoft Certified: Azure Developer Associate (AZ-204): Develop Azure Compute Solutions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-certified-azure-developer-associate-(az-204)-develop-azure-compute-solutions"
+        },
+        {
+          "title": "Microsoft Certified: Azure Developer Associate (AZ-204): Develop for Azure Storage",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-certified-azure-developer-associate-(az-204)-develop-for-azure-storage"
+        },
+        {
+          "title": "Microsoft Certified: Azure Developer Associate (AZ-204): Introduction",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-certified-azure-developer-associate-(az-204)-introduction"
+        },
+        {
+          "title": "Microsoft Certified: Azure Developer Associate (AZ-204): Third-Party Services",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/microsoft-certified-azure-developer-associate-(az-204)-third-party-services"
+        },
+        {
+          "title": "Monitor and Debug Azure Functions Solutions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-functions-monitor-debug-solutions"
+        },
+        {
+          "title": "Optimizing Azure Functions for Performance and Cost",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/ilx/optimizing-azure-functions-for-performance-and-cost"
+        },
+        {
+          "title": "Plan Azure Kubernetes Service (AKS)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/plan-aks"
+        },
+        {
+          "title": "Run Containers by Using Azure Container Instances",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/763dc642-7cf9-46e1-9aab-f2c675007626"
+        },
+        {
+          "title": "Securing Azure Functions Solutions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-functions-solutions-securing"
+        },
+        {
+          "title": "Security-focused Cloud Solutions with Azure",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-solutions-architecture-security-focused"
+        },
+        {
+          "title": "Survey Resource Alerts Using Azure Monitor",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/survey-resource-alerts-using-azure-monitor"
+        },
+        {
+          "title": "Understanding Azure Monitor Alerting",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/understanding-azure-monitor-alerting"
+        },
+        {
+          "title": "Using Azure Policy and Resource Locks",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/library/courses/using-azure-policy-and-resource-locks"
+        },
+        {
+          "title": "Using EF Core 6 with Azure Cosmos DB",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/ef-core-6-using-azure-cosmos-db"
+        }
+      ]
+    },
+    {
+      "id": "nosql",
+      "name": "NoSQL",
+      "items": [
+        {
+          "title": "NoSQL Foundations: Column-family Databases",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nosql-foundations-column-family-databases"
+        },
+        {
+          "title": "NoSQL Foundations: Document Databases",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nosql-foundations-document-databases"
+        },
+        {
+          "title": "NoSQL Foundations: Graph Databases",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nosql-foundations-graph-databases"
+        },
+        {
+          "title": "NoSQL Foundations: Introduction to NoSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nosql-foundations-introduction"
+        },
+        {
+          "title": "NoSQL Foundations: Key-value Databases",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nosql-foundations-key-value-databases"
+        }
+      ]
+    },
+    {
+      "id": "other-technical",
+      "name": "Other Technical",
+      "items": [
+        {
+          "title": "Bootstrap 5: Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/bootstrap-5-fundamentals"
+        },
+        {
+          "title": "Introduction to the Microsoft Power Platform Fundamentals (PL-900)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/intro-microsoft-power-platform-fundamentals-900"
+        },
+        {
+          "title": "Java SE Foundations: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/java-se-foundations-big-picture"
+        },
+        {
+          "title": "Node.js: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/nodejs-big-picture1"
+        },
+        {
+          "title": "PHP Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/fundamentals-php"
+        },
+        {
+          "title": "Robotic Process Automation: Getting Started",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/getting-started-robotic-process-automation"
+        },
+        {
+          "title": "Vue 3: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/vue-3-big-picture"
+        }
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "items": [
+        {
+          "title": "Filter and Sort Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/filter-sort-data-sql-postgresql"
+        },
+        {
+          "title": "Join and Combine Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/join-combine-data-sql-postgresql"
+        },
+        {
+          "title": "Query Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/query-data-sql-postgresql"
+        }
+      ]
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "items": [
+        {
+          "title": "Getting Help with PowerShell",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/getting-help-powershell"
+        },
+        {
+          "title": "Installing and Running PowerShell",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/installing-running-powershell"
+        },
+        {
+          "title": "Learning the PowerShell Language",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/powershell-language-learning"
+        }
+      ]
+    },
+    {
+      "id": "python-3",
+      "name": "Python 3",
+      "items": [
+        {
+          "title": "Classes and Object-oriented Programming in Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/classes-and-object-oriented-programming-in-python-3"
+        },
+        {
+          "title": "Development Environments and Package Management in Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-development-environments-package-management"
+        },
+        {
+          "title": "Flask Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/flask-foundations"
+        },
+        {
+          "title": "Python 3 Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-best-practices"
+        },
+        {
+          "title": "Python 3 Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-fundamentals"
+        },
+        {
+          "title": "Python 3 Regex Playbook",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-regex-playbook"
+        },
+        {
+          "title": "Python 3: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-the-big-picture"
+        },
+        {
+          "title": "Testing in Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-testing"
+        },
+        {
+          "title": "Working with Databases in Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-working-databases"
+        },
+        {
+          "title": "Working with Files in Python 3",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/python-3-working-files"
+        }
+      ]
+    },
+    {
+      "id": "rag-retrieval",
+      "name": "RAG & Retrieval",
+      "items": [
+        {
+          "title": "Context Indexing and Retrieval",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/context-indexing-retrieval"
+        },
+        {
+          "title": "Integrating Knowledge Bases for RAGs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rags-integrating-knowledge-bases"
+        },
+        {
+          "title": "Vector Space Models and Embeddings in RAGs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rags-vector-space-models-embeddings"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "items": [
+        {
+          "title": "React Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/react-fundamentals"
+        },
+        {
+          "title": "React: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/react-18-big-picture"
+        },
+        {
+          "title": "What Is React?",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/what-is-react"
+        },
+        {
+          "title": "What's New in React 19",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/whats-new-in-react-19"
+        }
+      ]
+    },
+    {
+      "id": "security-pen-testing",
+      "name": "Security & Pen Testing",
+      "items": [
+        {
+          "title": "OWASP Top 10 Security Risks",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/owasp-top-ten-security-risks"
+        },
+        {
+          "title": "OWASP Top 10: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/owasp-secure-coding-big-picture"
+        },
+        {
+          "title": "Secure Coding Best Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/secure-coding-best-practices"
+        },
+        {
+          "title": "Web App Pen Testing: Mapping",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/web-app-pen-testing-mapping"
+        },
+        {
+          "title": "Web App Pen Testing: Reconnaissance",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/web-app-pen-testing-reconnaissance"
+        },
+        {
+          "title": "Web App Pen Testing: Vulnerability Discovery",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/web-app-pen-testing-vuln-discovery"
+        }
+      ]
+    },
+    {
+      "id": "software-architecture-ddd",
+      "name": "Software Architecture & DDD",
+      "items": [
+        {
+          "title": "Clean Architecture: Patterns, Practices, and Principles",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/clean-architecture-patterns-practices-principles"
+        },
+        {
+          "title": "Domain-Driven Design Fundamentals",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/fundamentals-domain-driven-design"
+        },
+        {
+          "title": "Domain-driven Design in Practice",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/domain-driven-design-practice"
+        },
+        {
+          "title": "Domain-driven Design: CQRS in Practice",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/domain-driven-design-cqrs-practice"
+        },
+        {
+          "title": "Domain-Driven Design: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/domain-driven-design-big-picture"
+        }
+      ]
+    },
+    {
+      "id": "sql-server",
+      "name": "SQL Server",
+      "items": [
+        {
+          "title": "Advanced SQL Server Triggers: Optimizing and Troubleshooting",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-advanced-triggers-optimize-troubleshoot"
+        },
+        {
+          "title": "Designing Effective DML Triggers in SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-designing-effective-dml-triggers"
+        },
+        {
+          "title": "Introduction to Triggers in SQL Server: The Basics",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-triggers-basic-introduction"
+        },
+        {
+          "title": "Real-world Scenarios: Utilizing Triggers in SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-real-world-scenarios-utilizing-triggers"
+        },
+        {
+          "title": "Simplify SQL Queries with Common Table Expressions (CTEs)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-simplify-queries-ctes"
+        },
+        {
+          "title": "Triggers and Stored Procedures: A Combined Approach",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/triggers-stored-procedures-combined-approach"
+        },
+        {
+          "title": "Understanding Query Optimization in SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-understanding-query-optimization"
+        },
+        {
+          "title": "Working with Hierarchies in SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/sql-server-hierarchies-working"
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "name": "Terraform",
+      "items": [
+        {
+          "title": "Deploying and Managing Azure Infrastructure with Terraform",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/607829b0-f8c0-4cd1-941e-39c469981f66"
+        },
+        {
+          "title": "Terraform: Getting Started",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/terraform-getting-started-5"
+        },
+        {
+          "title": "Terraform: Providers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/terraform-providers"
+        },
+        {
+          "title": "Terraform: Variables and Outputs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/terraform-variables-outputs"
+        },
+        {
+          "title": "Welcome to Creating a Terraform Module",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/terraform-welcome-creating-module"
+        }
+      ]
+    },
+    {
+      "id": "testing-tdd",
+      "name": "Testing & TDD",
+      "items": [
+        {
+          "title": "Behavior-driven Development: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/behavior-driven-development-big-picture"
+        },
+        {
+          "title": "Test-driven Development (TDD) Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/test-driven-development-tdd-foundations"
+        },
+        {
+          "title": "Test-driven Development (TDD): Methodologies and Practices",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/test-driven-development-tdd-methodologies-practices"
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "items": [
+        {
+          "title": "TypeScript Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/typescript-foundations"
+        },
+        {
+          "title": "TypeScript Foundations: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/typescript-foundations-big-picture"
+        },
+        {
+          "title": "TypeScript in Practice: Unit Tests with Jest",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/typescript-5-building-unit-tests-jest"
+        }
+      ]
+    }
+  ]
+}
