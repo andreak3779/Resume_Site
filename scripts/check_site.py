@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the site before it is published: the course data, and no contact details under site/.
+"""Check the site before it is published: the data files, and no contact details under site/.
 
 Usage: python3 scripts/check_site.py [repository folder]
 
@@ -17,10 +17,13 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 
-DATA = "site/data/courses.json"
-SCHEMA = "schemas/courses.schema.json"
-# The version site/scripts/index.js understands. Raise both together.
-COURSE_SCHEMA_VERSION = 1
+COURSES = "site/data/courses.json"
+# Each data file, its schema and the version the site understands: site/scripts/index.js reads the
+# courses and scripts/render_resume.py the resume. Raise a version here and there together.
+DATA_FILES = (
+    (COURSES, "schemas/courses.schema.json", 1),
+    ("site/data/resume.json", "schemas/resume.schema.json", 1),
+)
 
 CONTACT_PATTERNS = {
     "email address": re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"),
@@ -34,25 +37,32 @@ UUID = re.compile(r"(?<![0-9a-f])[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}(?![
 
 
 def data_problems(root: Path) -> list[str]:
-    """What is wrong with the course data, judged by its schema."""
-    try:
-        schema = json.loads((root / SCHEMA).read_text(encoding="utf-8"))
-        data = json.loads((root / DATA).read_text(encoding="utf-8"))
-    except (OSError, ValueError) as error:
-        return [f"cannot read the course data or its schema: {error}"]
-    Draft202012Validator.check_schema(schema)
-    problems = [
-        f"{DATA} at {error.json_path}: breaks the schema rule {error.validator!r}"
-        for error in Draft202012Validator(schema).iter_errors(data)
-    ]
-    if problems:
-        return problems
-    if data["schema_version"] != COURSE_SCHEMA_VERSION:
-        problems.append(f"{DATA}: the page understands version {COURSE_SCHEMA_VERSION} only")
-    # JSON Schema cannot require this, and the page uses each id once.
-    repeated = [i for i, n in Counter(t["id"] for t in data["topics"]).items() if n > 1]
-    if repeated:
-        problems.append(f"{DATA}: topic ids used more than once: {', '.join(sorted(repeated))}")
+    """What is wrong with the data files, judged by their schemas."""
+    problems: list[str] = []
+    for data_name, schema_name, version in DATA_FILES:
+        try:
+            schema = json.loads((root / schema_name).read_text(encoding="utf-8"))
+            data = json.loads((root / data_name).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            problems.append(f"cannot read {data_name} or its schema: {error}")
+            continue
+        Draft202012Validator.check_schema(schema)
+        broken = [
+            f"{data_name} at {error.json_path}: breaks the schema rule {error.validator!r}"
+            for error in Draft202012Validator(schema).iter_errors(data)
+        ]
+        problems += broken
+        if broken:
+            continue
+        if data["schema_version"] != version:
+            problems.append(f"{data_name}: the site understands version {version} only")
+        if data_name == COURSES:
+            # JSON Schema cannot require this, and the page uses each id once.
+            repeated = [i for i, n in Counter(t["id"] for t in data["topics"]).items() if n > 1]
+            if repeated:
+                problems.append(
+                    f"{data_name}: topic ids used more than once: {', '.join(sorted(repeated))}"
+                )
     return problems
 
 
@@ -89,8 +99,11 @@ def main(argv: list[str]) -> int:
     if problems:
         print(f"{len(problems)} problem(s); the site will not be published")
         return 1
-    topics = json.loads((root / DATA).read_text(encoding="utf-8"))["topics"]
-    print(f"ok: {sum(len(t['items']) for t in topics)} courses and labs in {len(topics)} topics")
+    topics = json.loads((root / COURSES).read_text(encoding="utf-8"))["topics"]
+    print(
+        f"ok: the resume data, and {sum(len(t['items']) for t in topics)} courses and labs "
+        f"in {len(topics)} topics"
+    )
     return 0
 
 

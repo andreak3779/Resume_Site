@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "name": "Andrea Kaplen",
+  "tagline": "Modernizing legacy business systems with .NET, Angular and SQL Server",
+  "headline": "Full-Stack .NET Developer | Enterprise Applications",
+  "summary": "Full-stack developer with 10+ years of enterprise software experience in C#/.NET Core, ASP.NET Core Web API, and cloud solutions, including full-stack Angular development. Solid experience with object-oriented design, legacy system modernization, API design, CI/CD automation, and test-driven development. AZ-900 certified. AI-assisted development practitioner (daily use of Claude, including Claude Code; near-daily use of GitHub Copilot Pro and Ollama) who directs coding agents against a written plan, tests and CI gates and verifies their output through regression comparison, security review and code review (portfolio projects: CookingTime, job-o-matic-assistant), specializing in prompt engineering, secure development, and AI-assisted automation workflows. Completed coursework and labs aligned to the Azure AI Cloud Developer Associate (AI-200) exam domains.",
+  "highlights": [
+    "Modernized legacy systems at three employers, including ASP.NET Web Forms to Angular 12 as part of a team.",
+    "Cut a drug data transformation from 8 hours to 1 hour with SSIS, T-SQL and regular expressions.",
+    "Led development of a real-time C#/ASP.NET Core API that resolved data inconsistency between HubSpot and Microsoft Dynamics 365 Sales.",
+    "Built ASP.NET Core Web APIs and Angular 12–14 front ends, tested with xUnit, Moq and Jest, and provided on-call production support.",
+    "Directed AI coding agents under tests, CI gates and written decision records in CookingTime and job-o-matic-assistant."
+  ],
+  "cards": [
+    {
+      "label": "Core Stack",
+      "value": ".NET + Angular",
+      "text": "C#, ASP.NET Core Web API, Entity Framework Core and SQL Server, with Angular and TypeScript on the front end."
+    },
+    {
+      "label": "Strength",
+      "value": "Legacy Modernization",
+      "text": "Web Forms to Angular, MS Access to ASP.NET on SQL Server, and Clipper to SQL Server."
+    },
+    {
+      "label": "Now",
+      "value": "AZ-900 Certified",
+      "text": "Building portfolio projects, including CookingTime (.NET 10 Blazor) and job-o-matic-assistant (Python and MCP)."
+    }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/andrea3779/",
+    "github": "https://github.com/andreak3779",
+    "pluralsight": "https://app.pluralsight.com/profile/andreak9731"
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "Angular (v12–14 production, modern Angular coursework)",
+        "TypeScript",
+        "RxJS",
+        "Signals",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "ASP.NET Core MVC"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "C#",
+        "ASP.NET Core Web API",
+        ".NET Core",
+        ".NET Framework 4.8",
+        "Entity Framework Core",
+        "VB.NET",
+        "Python (Flask, FastAPI — course-level)"
+      ]
+    },
+    {
+      "category": "Database",
+      "items": [
+        "MS SQL Server",
+        "T-SQL",
+        "SSIS",
+        "SSRS",
+        "SSAS",
+        "DB2",
+        "MySQL"
+      ]
+    },
+    {
+      "category": "AI, DevOps, and Tools",
+      "items": [
+        "Azure DevOps",
+        "GitLab CI/CD",
+        "Git",
+        "Octopus Deploy",
+        "TFS",
+        "Jira",
+        "Docker",
+        "GitHub Actions",
+        "GitHub CLI",
+        "VS Code",
+        "GitHub Copilot",
+        "Claude Code"
+      ]
+    },
+    {
+      "category": "Cloud and Platforms",
+      "items": [
+        "Microsoft Dynamics 365",
+        "Power Platform",
+        "SharePoint Online",
+        "Azure App Services",
+        "Azure Functions"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "code": "AZ-900",
+      "date": "2026-04-18",
+      "url": ""
+    }
+  ],
+  "roles": [
+    {
+      "title": "Professional Development & Portfolio Building",
+      "company": "",
+      "location": "",
+      "dates": "May 2025 – Present",
+      "bullets": [
+        "GitHub Portfolio Enhancement: job-o-matic-assistant (Python + MCP server development, deterministic fit-gated document generation), Resume_Site (GitHub Actions CI/CD), awk_linux_scripts (Bash Linux system administration & automation), and CookingTime (see below) — elevating prompt engineering, Python, MCP/agentic tooling, and .NET 10/Blazor/clean architecture from course-only to portfolio-level evidence.",
+        "Pluralsight & Microsoft Learn Training: 278 Pluralsight courses and 40 labs plus 81 Microsoft Learn modules and 12 learning paths (63+ hours) since October 2025, covering ASP.NET Core and C#, Angular, Azure and containers, APIs and microservices, SQL Server, application security, and Claude and agentic AI."
+      ]
+    },
+    {
+      "title": "Senior Full-Stack Developer",
+      "company": "Johnston Group",
+      "location": "Winnipeg, MB (Hybrid)",
+      "dates": "October 2022 – May 2025",
+      "bullets": [
+        "Worked as part of a team to modernize the quote management system, migrating from legacy ASP.NET Web Forms to Angular 12; integrated the corporate JWT authentication; implemented a service-oriented architecture (SOA) with layered services (controller-service-repository pattern) using C#, Entity Framework Core, and DB2 (IBM i / AS400)",
+        "Developed RESTful APIs using ASP.NET Core Web API, C#, Entity Framework Core, and LINQ to query DB2 databases, enhancing query performance",
+        "Built front-end components with Angular (v12–v14), TypeScript, RxJS, and Angular Material, with Node.js and Angular CLI; ensured multi-browser compatibility using Nx, Bootstrap, CSS/SASS, and HTML; wrote front-end unit tests with Jest",
+        "Created unit and integration tests using xUnit and Moq; removed technical debt and increased test coverage as part of departmental strategic objective",
+        "Provided on-call production support, diagnosing and resolving production issues using browser developer tools (Chrome DevTools), logz.io log aggregation and log monitoring, DB2 queries, Rider IDE, VS Code, and .NET debugging features",
+        "Managed CI/CD deployments through GitLab pipelines; utilized SourceTree for version control and DBeaver for database management"
+      ]
+    },
+    {
+      "title": "SharePoint Developer",
+      "company": "Price Industries Ltd.",
+      "location": "Winnipeg, MB (Hybrid)",
+      "dates": "July 2021 – October 2022",
+      "bullets": [
+        "Documented system architecture by analyzing and mapping data flows across Power Platform Apps, SharePoint Online Sites, and Power Automate workflows to support system understanding and maintenance",
+        "Enhanced quality control issue tracking application by implementing improvements to Power Platform Canvas Apps with Power Automate workflows and SharePoint/M365 integration",
+        "Developed new SharePoint Online sites and supporting applications using the Power Platform (Power Apps and Power Automate)"
+      ]
+    },
+    {
+      "title": ".NET Developer",
+      "company": "Price Industries Ltd.",
+      "location": "Winnipeg, MB (Hybrid)",
+      "dates": "September 2019 – June 2021",
+      "bullets": [
+        "Led development of a real-time custom API in C#/ASP.NET Core (REST, JSON, OData, JWT OAuth, NuGet) to resolve data inconsistency between HubSpot and Microsoft Dynamics 365 Sales caused by manual data entry — reading Dynamics 365 Sales data through the Dataverse Web API for HubSpot and SharePoint Online, adding sales lead documents to SharePoint folders through the MS Graph API, then updating the sales lead in Dynamics through the Web API",
+        "Integrated the All-In-One Dispatcher service with Microsoft Dataverse to read/write Dynamics 365 Sales data tables and with the MS Graph API to store project files in a SharePoint document library; secured the integration with Azure AD identity platform token-based authentication, monitored with Azure Application Insights telemetry, and validated it using Postman",
+        "Built a PlanSwift plugin for the All-In-One desktop application to import takeoff files, including designing a custom takeoff file XML template, using C#, LINQ, WPF, XAML, and XML",
+        "Coordinated release management by managing change requests and deploying releases through CI/CD pipelines using Azure DevOps Pipeline, Octopus Deploy, Git, and TFS across multiple environments"
+      ]
+    },
+    {
+      "title": "Programmer / System Analyst",
+      "company": "Paul's Hauling",
+      "location": "Winnipeg, MB (Onsite)",
+      "dates": "May 2019 – August 2019",
+      "bullets": [
+        "Gathered business requirements and developed reports using SQL Server Reporting Services (SSRS), T-SQL, and MS SQL Server 2012; performed data analysis and collaborated with Trimble (TMT) vendor to investigate and resolve IT issues",
+        "Modernized legacy Clipper application by migrating business logic to SQL Server 2012 using stored procedures, functions, views, and SQL jobs, enabling faster sales data access and greater reporting flexibility",
+        "Administered SQL Server databases including user access management, query performance tuning, backup/recovery, and business intelligence (BI) reporting using MS SQL Server 2012, T-SQL, SSRS, SSIS, SSAS, and SQL Server Management Studio (SSMS)",
+        "Coordinated scheduling and deployment of software patches and releases with third-party vendors and internal stakeholders, while providing direct end-user support for system issues"
+      ]
+    },
+    {
+      "title": ".NET Developer",
+      "company": "UDS Health Ltd.",
+      "location": "Winnipeg, MB (Onsite)",
+      "dates": "November 2015 – April 2019",
+      "bullets": [
+        "Automated drug data transformation process by developing SQL Server Integration Services (SSIS) packages with T-SQL and regular expressions, reducing processing time from 8 hours to 1 hour, quantified in execution metrics",
+        "Modernized legacy prescription/order management application by migrating from an MS Access database (linked to MS SQL Server) to a full ASP.NET Web Forms application in VB.NET backed entirely by MS SQL Server, eliminating the need for Microsoft Office Professional installations on user workstations, removing IT's manual software deployment burden, and replacing per-user MS Access file copies with centralized, streamlined application deployment",
+        "Integrated internal WinForms applications with third-party APIs and QuickBooks Enterprise, and integrated web applications/services with third-party Web APIs using C#, VB.NET, REST, SOAP, Postman, HTTP, JSON, XML, and LINQ",
+        "Owned and administered the organization's Ubuntu-based Git source control server, implementing Git repositories accessed via git clients (SourceTree, gitkraken) and establishing organization-wide version control, code quality management, and release tracking"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "job-o-matic-assistant",
+      "url": "https://github.com/andreak3779/job-o-matic-assistant",
+      "description": "Rule-based job-search toolkit for one person's search."
+    },
+    {
+      "name": "CookingTime",
+      "url": "https://github.com/andreak3779/CookingTime",
+      "description": "Legacy .NET Framework WinForms cooking-time calculator rebuilt as a .NET 10 Blazor WebAssembly app under a branch → checkpoint → ADR → docs workflow, migrated and then hardened across 19 phases."
+    },
+    {
+      "name": "MoviesApp",
+      "url": "https://github.com/andreak3779/MoviesApp",
+      "description": "Multi-service movie application in a monorepo — an Angular 22 client (optional SSR), an ASP.NET Core MVC web app, and an ASP.NET Core Web API, each independently containerized."
+    },
+    {
+      "name": "awk_linux_scripts",
+      "url": "https://github.com/andreak3779/awk_linux_scripts",
+      "description": "Linux maintenance scripts for terminal-based system administration — hardware inspection and automated package update/cleanup workflows for Debian-based distributions."
+    }
+  ]
+}

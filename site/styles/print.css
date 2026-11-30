@@ -86,6 +86,47 @@
     color: #333 !important;
   }
 
+  /* These are pale on screen, against a dark panel. */
+  .eyebrow {
+    display: none !important;
+  }
+
+  .hero-tagline,
+  .hero-title {
+    color: #333 !important;
+  }
+
+  /* On paper the columns stack. Equal-height boxes and flex rows then overlap or spill over
+     their borders at page breaks, so boxes take the height of their text. */
+  .row {
+    display: block !important;
+  }
+
+  .row > [class*="col-"] {
+    width: 100% !important;
+    margin-bottom: 0.75rem;
+  }
+
+  .stat-card,
+  .stat-card.h-100,
+  .skill-group {
+    height: auto !important;
+    min-height: 0 !important;
+    break-inside: avoid;
+  }
+
+  /* Keep a heading with what follows it. */
+  .section-title,
+  .experience-heading,
+  .experience-entry h3,
+  .skill-group h3 {
+    break-after: avoid;
+  }
+
+  .experience-heading {
+    break-inside: avoid;
+  }
+
   .site-footer {
     border-top: 0 !important;
     background: transparent !important;
