@@ -107,7 +107,7 @@ def home(data: Data) -> list[str]:
         lines += card("Highlights", items("highlight-list", data["highlights"]), " intro-card")
     if data["cards"]:
         width = 12 // min(len(data["cards"]), 3)
-        lines.append('<div class="row g-4 mt-1">')
+        lines.append('<div class="row g-4 mt-1 home-cards">')
         for entry in data["cards"]:
             lines += [
                 f'  <div class="col-lg-{width}">',
@@ -122,7 +122,7 @@ def home(data: Data) -> list[str]:
     paragraphs = [p for p in data["summary"].split("\n\n") if p.strip()]
     if paragraphs:
         body = [f"<p>{text(p)}</p>" for p in paragraphs]
-        lines += card("Summary", body, " mt-4")
+        lines += card("Summary", body, " mt-4 summary-card")
     return lines
 
 

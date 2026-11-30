@@ -113,7 +113,7 @@
       "location": "",
       "dates": "May 2025 – Present",
       "bullets": [
-        "GitHub Portfolio Enhancement: job-o-matic-assistant (Python + MCP server development, deterministic fit-gated document generation), Resume_Site (GitHub Actions CI/CD), awk_linux_scripts (Bash Linux system administration & automation), and CookingTime (see below) — elevating prompt engineering, Python, MCP/agentic tooling, and .NET 10/Blazor/clean architecture from course-only to portfolio-level evidence.",
+        "GitHub Portfolio Enhancement: job-o-matic-assistant (Python + MCP server development, deterministic fit-gated document generation), Resume_Site (GitHub Actions deployment with data and privacy checks before publishing), awk_linux_scripts (Bash Linux system administration & automation), and CookingTime (see below) — elevating prompt engineering, Python, MCP/agentic tooling, and .NET 10/Blazor/clean architecture from course-only to portfolio-level evidence.",
         "Pluralsight & Microsoft Learn Training: 278 Pluralsight courses and 40 labs plus 81 Microsoft Learn modules and 12 learning paths (63+ hours) since October 2025, covering ASP.NET Core and C#, Angular, Azure and containers, APIs and microservices, SQL Server, application security, and Claude and agentic AI."
       ]
     },
@@ -183,12 +183,12 @@
     {
       "name": "job-o-matic-assistant",
       "url": "https://github.com/andreak3779/job-o-matic-assistant",
-      "description": "Rule-based job-search toolkit for one person's search."
+      "description": "Python job-search toolkit that rates a posting against a typed profile and gates document generation; one codebase serves a CLI, an MCP server, Claude Code skills and a local web page."
     },
     {
       "name": "CookingTime",
       "url": "https://github.com/andreak3779/CookingTime",
-      "description": "Legacy .NET Framework WinForms cooking-time calculator rebuilt as a .NET 10 Blazor WebAssembly app under a branch → checkpoint → ADR → docs workflow, migrated and then hardened across 19 phases."
+      "description": "Legacy WinForms cooking-time calculator rebuilt as a .NET 10 Blazor WebAssembly app with Clean Architecture, layered tests and a blocking CI gate."
     },
     {
       "name": "MoviesApp",

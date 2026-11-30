@@ -1,140 +1,295 @@
+/* The printed resume is compact: plain text, no cards, and only what an employer needs on paper.
+   Left out: the summary paragraph, the summary cards, the training description, the course lists
+   and the footer. Everything else on the page is printed. */
+
+@page {
+  margin: 10mm 12mm;
+}
+
 @media print {
   :root {
     color-scheme: light;
   }
 
+  html {
+    font-size: 12px;
+  }
+
   body {
     background: #fff !important;
     color: #000 !important;
-    font-size: 11pt;
+    font-size: 9.25pt;
+    line-height: 1.3;
   }
+
+  /* -- not printed ------------------------------------------------------------------------- */
 
   .skip-link,
   .resume-nav,
-  .btn-resume {
+  .btn-resume,
+  .eyebrow,
+  .row.home-cards,
+  .summary-card,
+  #training-pane .education-entry > p.mb-2,
+  #training-pane noscript,
+  .course-groups,
+  .site-footer {
     display: none !important;
   }
 
+  /* -- page frame ------------------------------------------------------------------------- */
+
+  .container {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
   .site-header {
-    padding-bottom: 0 !important;
-  }
-
-  .hero-panel,
-  .content-card,
-  .skill-group,
-  .summary-pill {
-    background: #fff !important;
-    color: #000 !important;
-    box-shadow: none !important;
-    border: 1px solid #ccc !important;
-  }
-
-  .experience-heading {
     padding: 0 !important;
-    background: transparent !important;
-    border-left: 0 !important;
-    border-radius: 0 !important;
-  }
-
-  .experience-meta {
-    padding: 0 !important;
-    background: transparent !important;
-  }
-
-  .hero-panel {
-    padding: 0 !important;
-    border: 0 !important;
-    display: block !important;
-  }
-
-  .hero-actions {
-    padding: 0 !important;
-    margin-top: 1rem;
-    border: 0 !important;
-    background: transparent !important;
-  }
-
-  .contact-list a,
-  a {
-    color: #000 !important;
-  }
-
-  a::after {
-    content: " (" attr(href) ")";
-    font-size: 9pt;
   }
 
   .tab-content > .tab-pane {
     display: block !important;
     opacity: 1 !important;
+    margin: 0 !important;
   }
 
-  .tab-content > .tab-pane + .tab-pane {
-    margin-top: 1.5rem;
-  }
-
-  /* Print the count for each topic, not the course lists. */
-  .course-groups {
-    display: none !important;
-  }
-
+  .hero-panel,
+  .hero-actions,
+  .content-card,
+  .skill-group,
+  .education-entry,
+  .experience-entry,
+  .experience-heading,
+  .experience-meta,
   .summary-pill {
-    break-inside: avoid;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: #000 !important;
   }
 
-  .summary-label {
-    color: #333 !important;
+  /* -- header ------------------------------------------------------------------------------ */
+
+  .hero-panel {
+    display: block !important;
   }
 
-  /* These are pale on screen, against a dark panel. */
-  .eyebrow {
-    display: none !important;
+  .site-header h1 {
+    margin: 0 !important;
+    font-size: 18pt;
   }
 
   .hero-tagline,
   .hero-title {
-    color: #333 !important;
+    max-width: none;
+    margin: 0 !important;
+    font-size: 10pt;
+    color: #222 !important;
   }
 
-  /* On paper the columns stack. Equal-height boxes and flex rows then overlap or spill over
-     their borders at page breaks, so boxes take the height of their text. */
+  .contact-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14pt;
+    margin: 2pt 0 0 !important;
+  }
+
+  .contact-list li {
+    margin: 0 !important;
+  }
+
+  /* -- sections ---------------------------------------------------------------------------- */
+
+  .section-title {
+    margin: 8pt 0 3pt !important;
+    padding: 0 0 1pt !important;
+    border-bottom: 1px solid #999 !important;
+    font-size: 11.5pt;
+    color: #000 !important;
+    break-after: avoid;
+  }
+
+  .highlight-list,
+  .detail-list {
+    margin: 0 !important;
+    padding-left: 12pt !important;
+    color: #000 !important;
+  }
+
+  .highlight-list li,
+  .detail-list li {
+    margin: 0 0 1pt !important;
+    break-inside: avoid;
+  }
+
+  /* -- skills: a line or two for each category --------------------------------------------- */
+
   .row {
     display: block !important;
+    margin: 0 !important;
   }
 
   .row > [class*="col-"] {
     width: 100% !important;
-    margin-bottom: 0.75rem;
+    margin: 0 !important;
+    padding: 0 !important;
   }
 
-  .stat-card,
-  .stat-card.h-100,
   .skill-group {
     height: auto !important;
-    min-height: 0 !important;
     break-inside: avoid;
   }
 
-  /* Keep a heading with what follows it. */
-  .section-title,
-  .experience-heading,
-  .experience-entry h3,
   .skill-group h3 {
+    display: inline;
+    margin: 0 4pt 0 0 !important;
+    font-size: 9.5pt;
+  }
+
+  .skill-group h3::after {
+    content: ":";
+  }
+
+  .pill-list {
+    display: inline !important;
+  }
+
+  .skill-pill {
+    display: inline !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    font-size: 9.5pt;
+    color: #000 !important;
+  }
+
+  .skill-pill:not(:last-child)::after {
+    content: ",";
+  }
+
+  /* -- experience and projects ------------------------------------------------------------- */
+
+  .experience-entry {
+    margin-bottom: 5pt !important;
+  }
+
+  /* Dates stay beside the heading; the narrow-screen style would put them underneath. */
+  .experience-heading,
+  .education-heading {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8pt;
+    break-inside: avoid;
     break-after: avoid;
   }
 
-  .experience-heading {
+  .experience-entry h3,
+  .education-entry h3 {
+    margin: 0 !important;
+    font-size: 10pt;
+    color: #000 !important;
+    break-after: avoid;
+  }
+
+  /* The employer follows the title on one line, wrapping when it is long. */
+  .experience-heading > div,
+  .education-heading > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 7pt;
+  }
+
+  .experience-company {
+    margin: 0 !important;
+    font-weight: normal;
+    color: #222 !important;
+  }
+
+  .experience-meta {
+    font-weight: normal;
+    white-space: nowrap;
+  }
+
+  #projects-pane .experience-entry {
+    margin-bottom: 2pt !important;
     break-inside: avoid;
   }
 
-  .site-footer {
-    border-top: 0 !important;
-    background: transparent !important;
-    padding: 1rem 0 !important;
+  #projects-pane h3,
+  #projects-pane p {
+    display: inline;
   }
 
-  .site-footer p {
+  #projects-pane h3::after {
+    content: " \2014  ";
+  }
+
+  /* -- training: the count for each topic as running text ---------------------------------- */
+
+  .education-entry {
+    margin-bottom: 4pt !important;
+  }
+
+  #pluralsight-status {
+    margin: 2pt 0 !important;
     color: #000 !important;
-    font-style: normal !important;
+  }
+
+  .course-summary {
+    display: block !important;
+    margin: 0 !important;
+  }
+
+  .summary-pill {
+    display: inline !important;
+    min-width: 0;
+  }
+
+  /* The line above already gives the total. */
+  .summary-pill:first-child {
+    display: none !important;
+  }
+
+  .summary-label {
+    display: inline !important;
+    margin: 0 !important;
+    font-size: 9.5pt;
+    letter-spacing: normal;
+    text-transform: none;
+    color: #000 !important;
+  }
+
+  .summary-pill strong {
+    display: inline !important;
+    margin-left: 3pt;
+    font-size: 9.5pt;
+  }
+
+  .summary-pill:not(:last-child)::after {
+    content: "; ";
+  }
+
+  /* -- links: print an address only where a reader may need to type it --------------------- */
+
+  a {
+    color: #000 !important;
+    text-decoration: none;
+  }
+
+  a::after {
+    content: none;
+  }
+
+  .contact-list a::after,
+  #training-pane .education-entry a::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
   }
 }

@@ -119,7 +119,8 @@ training introduction and the page frame) is edited by hand.
 - Keyboard navigation support
 - Skip-link functionality
 - Responsive design for all screen sizes
-- Print-friendly layout for PDF export (course counts by topic, without the course lists)
+- Compact print layout for PDF export: it leaves out the summary paragraph, the summary cards and
+  the course lists, and prints the course count for each topic
 - Good color contrast and readable font sizing
 
 ## Public repositories
