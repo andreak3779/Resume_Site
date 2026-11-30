@@ -1,0 +1,107 @@
+@media print {
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+  }
+
+  .skip-link,
+  .resume-nav,
+  .btn-resume {
+    display: none !important;
+  }
+
+  .site-header {
+    padding-bottom: 0 !important;
+  }
+
+  .hero-panel,
+  .content-card,
+  .skill-group,
+  .summary-pill,
+  .course-list .list-group-item {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+
+  .experience-heading {
+    padding: 0 !important;
+    background: transparent !important;
+    border-left: 0 !important;
+    border-radius: 0 !important;
+  }
+
+  .experience-meta {
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .hero-panel {
+    padding: 0 !important;
+    border: 0 !important;
+    display: block !important;
+  }
+
+  .hero-actions {
+    padding: 0 !important;
+    margin-top: 1rem;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  .contact-list a,
+  a {
+    color: #000 !important;
+  }
+
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+  }
+
+  .tab-content > .tab-pane {
+    display: block !important;
+    opacity: 1 !important;
+  }
+
+  .tab-content > .tab-pane + .tab-pane {
+    margin-top: 1.5rem;
+  }
+
+  .course-group,
+  .course-group-button {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .course-group-button {
+    border: 1px solid #ccc !important;
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  .collapse-icon {
+    display: none !important;
+  }
+
+  .course-list {
+    display: block !important;
+  }
+
+  .site-footer {
+    border-top: 0 !important;
+    background: transparent !important;
+    padding: 1rem 0 !important;
+  }
+
+  .site-footer p {
+    color: #000 !important;
+    font-style: normal !important;
+  }
+}
