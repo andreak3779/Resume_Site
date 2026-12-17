@@ -268,6 +268,11 @@
           "url": "https://app.pluralsight.com/library/courses/dot-net-6-desktop-development-big-picture"
         },
         {
+          "title": ".NET MAUI: The Big Picture",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/dot-net-maui-big-picture"
+        },
+        {
           "title": "ASP.NET Core 10 Blazor Foundations",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/blazor-foundations"
@@ -366,6 +371,11 @@
           "title": "NoSQL and Polyglot Data Access in C# 14",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/c-sharp-14-nosql-polyglot-data-access"
+        },
+        {
+          "title": "Refactoring to SOLID in C# 14",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/c-sharp-14-refactoring-solid"
         },
         {
           "title": "Secure Coding with C#",
@@ -474,6 +484,11 @@
           "url": "https://app.pluralsight.com/library/courses/practical-applications-claude"
         },
         {
+          "title": "Claude Security, Reliability, and Cost Optimization",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/cost-optimization-reliability-claude-security"
+        },
+        {
           "title": "Foundations of Claude",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/claude-foundations"
@@ -496,6 +511,22 @@
       ]
     },
     {
+      "id": "data-modeling",
+      "name": "Data Modeling",
+      "items": [
+        {
+          "title": "Data Modeling Core Concepts",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/core-concepts-data-modeling"
+        },
+        {
+          "title": "Data Modeling for Modern Data Architectures",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/modern-data-architectures-data-modeling"
+        }
+      ]
+    },
+    {
       "id": "generative-ai-ai-assisted-development",
       "name": "Generative AI & AI-Assisted Development",
       "items": [
@@ -513,6 +544,11 @@
           "title": "Agentic AI for Developers",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/agentic-ai-developers"
+        },
+        {
+          "title": "Agentic AI Fundamentals in the Microsoft Ecosystem",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/agentic-ai-fundamentals-microsoft-ecosystem"
         },
         {
           "title": "Applied AI-Assisted Coding",
@@ -653,6 +689,11 @@
           "title": "Introduction to Open-source LLMs",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/open-source-llms-introduction"
+        },
+        {
+          "title": "Key Concepts Machine Learning",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/key-concepts-machine-learning"
         },
         {
           "title": "Models and Parameters for Developers",
@@ -858,6 +899,11 @@
           "url": "https://app.pluralsight.com/library/courses/becoming-better-negotiator"
         },
         {
+          "title": "Becoming a Manager",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/becoming-a-manager"
+        },
+        {
           "title": "Better Communication for Better Relationships",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/better-communication-for-better-relationships"
@@ -908,6 +954,11 @@
           "url": "https://app.pluralsight.com/library/courses/introduction-to-leadership-and-management-for-developers"
         },
         {
+          "title": "Introduction to Leadership for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-to-leadership-developers"
+        },
+        {
           "title": "Leadership and Communication Skills for Software Engineers",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/leadership-and-communication-skills-for-software-engineers"
@@ -918,6 +969,16 @@
           "url": "https://app.pluralsight.com/library/courses/leadership-for-non-managers"
         },
         {
+          "title": "Leadership Techniques for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/leadership-techniques-developers"
+        },
+        {
+          "title": "Management Fundamentals for Developers",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/management-fundamentals-developers"
+        },
+        {
           "title": "Managing IT: Communication",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/managing-it-communication"
@@ -926,6 +987,11 @@
           "title": "Overcoming Imposter Syndrome",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/overcoming-imposter-syndrome"
+        },
+        {
+          "title": "Think Like a Leader",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/think-like-a-leader"
         },
         {
           "title": "Understanding Your Audience",
@@ -1408,9 +1474,19 @@
           "url": "https://app.pluralsight.com/library/courses/filter-sort-data-sql-postgresql"
         },
         {
+          "title": "Group and Aggregate Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/group-aggregate-data-sql-postgresql"
+        },
+        {
           "title": "Join and Combine Data with SQL in PostgreSQL",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/join-combine-data-sql-postgresql"
+        },
+        {
+          "title": "Modify Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/modify-data-sql-postgresql"
         },
         {
           "title": "Query Data with SQL in PostgreSQL",
@@ -1460,6 +1536,11 @@
           "url": "https://app.pluralsight.com/library/courses/flask-foundations"
         },
         {
+          "title": "Guided: Python Basics and Data Structures",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/df8ee04b-6522-44d2-89ba-2f873976e797/learn"
+        },
+        {
           "title": "Python 3 Best Practices",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/python-3-best-practices"
@@ -1506,9 +1587,29 @@
           "url": "https://app.pluralsight.com/library/courses/context-indexing-retrieval"
         },
         {
+          "title": "Deploying and Maintaining RAG Systems",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rag-systems-deploying-maintaining"
+        },
+        {
+          "title": "Evaluating RAG Solutions",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rag-solutions-evaluating"
+        },
+        {
           "title": "Integrating Knowledge Bases for RAGs",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/rags-integrating-knowledge-bases"
+        },
+        {
+          "title": "Modular RAGs",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/rags-modular"
+        },
+        {
+          "title": "Optimizing Data Retrieval Techniques",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/data-retrieval-techniques-optimizing"
         },
         {
           "title": "Vector Space Models and Embeddings in RAGs",
@@ -1522,9 +1623,14 @@
       "name": "React",
       "items": [
         {
+          "title": "Guided: Upgrading to React 19",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/1683c061-3e48-4c7f-9d3d-ef711db724ce/learn"
+        },
+        {
           "title": "React Fundamentals",
           "kind": "course",
-          "url": "https://app.pluralsight.com/library/courses/react-fundamentals"
+          "url": "https://app.pluralsight.com/library/courses/react-18-fundamentals"
         },
         {
           "title": "React: The Big Picture",
@@ -1539,7 +1645,7 @@
         {
           "title": "What's New in React 19",
           "kind": "course",
-          "url": "https://app.pluralsight.com/library/courses/whats-new-in-react-19"
+          "url": "https://app.pluralsight.com/library/courses/whats-new-react-19"
         }
       ]
     },
