@@ -515,6 +515,11 @@
       "name": "Data Modeling",
       "items": [
         {
+          "title": "Conceptual and Logical Data Modeling",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/conceptual-logical-data-modeling"
+        },
+        {
           "title": "Data Modeling Core Concepts",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/core-concepts-data-modeling"
@@ -684,6 +689,11 @@
           "title": "Introduction to Developing AI Agents",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/introduction-developing-ai-agents"
+        },
+        {
+          "title": "Introduction to Model Context Protocol (MCP)",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-model-context-protocol-mcp"
         },
         {
           "title": "Introduction to Open-source LLMs",
@@ -914,6 +924,21 @@
           "url": "https://app.pluralsight.com/library/courses/building-healthy-interpersonal-relationships-at-work"
         },
         {
+          "title": "Critical Thinking Foundations",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/critical-thinking-foundations"
+        },
+        {
+          "title": "Critical Thinking: Applying Strategies at Work",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/critical-thinking-applying-strategies-work"
+        },
+        {
+          "title": "Critical Thinking: Evaluating Information and Risk",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/critical-thinking-evaluating-information-risk"
+        },
+        {
           "title": "Dealing with Stress and Anxiety in the Workplace",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/workplace-stress-anxiety"
@@ -1002,6 +1027,17 @@
           "title": "Working and Communicating with Different Personalities",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/working-and-communicating-with-different-personalities"
+        }
+      ]
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "items": [
+        {
+          "title": "Managing Jobs and Processes with Bash and Z Shell",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/managing-jobs-processes-bash-z-shell"
         }
       ]
     },
@@ -1256,6 +1292,11 @@
           "url": "https://app.pluralsight.com/hands-on/labs/702def3f-c748-4120-95be-e80c705ddfde"
         },
         {
+          "title": "Integrate Azure Container Instances with Azure Key Vault",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/hands-on/labs/ca5c0b08-f53e-4861-a313-d2900d57c5cd"
+        },
+        {
           "title": "Integrate Azure Container Instances with Azure Services",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/azure-container-instances-integrate-azure-services"
@@ -1344,6 +1385,11 @@
           "title": "Monitor and Debug Azure Functions Solutions",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/azure-functions-monitor-debug-solutions"
+        },
+        {
+          "title": "Monitor and Secure Azure Container Instances",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/azure-containter-instances-monitor-secure"
         },
         {
           "title": "Optimizing Azure Functions for Performance and Cost",
@@ -1469,6 +1515,11 @@
       "name": "PostgreSQL",
       "items": [
         {
+          "title": "Explore Patient Data with SQL in PostgreSQL",
+          "kind": "lab",
+          "url": "https://app.pluralsight.com/code-labs/contents/9d3a96b5-3f88-41d3-b992-bb634362ce92/learn"
+        },
+        {
           "title": "Filter and Sort Data with SQL in PostgreSQL",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/filter-sort-data-sql-postgresql"
@@ -1492,6 +1543,16 @@
           "title": "Query Data with SQL in PostgreSQL",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/query-data-sql-postgresql"
+        },
+        {
+          "title": "Query Semi-structured Data with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/query-semi-structured-data-sql-postgresql"
+        },
+        {
+          "title": "Write Reusable and Reliable Code with SQL in PostgreSQL",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/write-reusable-reliable-code-sql-postgresql"
         }
       ]
     },
@@ -1710,6 +1771,11 @@
           "url": "https://app.pluralsight.com/library/courses/domain-driven-design-cqrs-practice"
         },
         {
+          "title": "Domain-driven Design: Specification Pattern",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/domain-driven-design-specification-pattern"
+        },
+        {
           "title": "Domain-Driven Design: The Big Picture",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/domain-driven-design-big-picture"
@@ -1721,6 +1787,11 @@
       "name": "SQL Server",
       "items": [
         {
+          "title": "Advanced Querying Techniques in SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/advanced-querying-techniques-sql-server"
+        },
+        {
           "title": "Advanced SQL Server Triggers: Optimizing and Troubleshooting",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/sql-server-advanced-triggers-optimize-troubleshoot"
@@ -1729,6 +1800,11 @@
           "title": "Designing Effective DML Triggers in SQL Server",
           "kind": "course",
           "url": "https://app.pluralsight.com/library/courses/sql-server-designing-effective-dml-triggers"
+        },
+        {
+          "title": "Introduction to SQL Server",
+          "kind": "course",
+          "url": "https://app.pluralsight.com/library/courses/introduction-sql-server"
         },
         {
           "title": "Introduction to Triggers in SQL Server: The Basics",
